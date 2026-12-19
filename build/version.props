@@ -1,7 +1,7 @@
 <Project>
   <PropertyGroup>
     <VersionMain>10.0</VersionMain>
-    <VersionPrefix>1</VersionPrefix>
+    <VersionPrefix>2</VersionPrefix>
     <VersionSuffix>-preview.</VersionSuffix>
     <VersionSuffixVersion>522</VersionSuffixVersion>
     <!--<Version>$(VersionMain).$(VersionPrefix)$(VersionSuffix)$(VersionSuffixVersion)</Version>
