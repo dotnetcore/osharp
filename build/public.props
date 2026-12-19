@@ -29,7 +29,17 @@
   <ItemGroup>
     <None Include="..\..\build\icon.png" Pack="true" Visible="false" PackagePath=""/>
   </ItemGroup>
-
+  
+  <!-- .NET 6 版本 -->
+  <PropertyGroup Condition="'$(TargetFramework)' == 'net6.0'">
+    <ExtensionsVersion>6.*</ExtensionsVersion>
+  </PropertyGroup>
+  
+  <!-- .NET 8 版本 -->
+  <PropertyGroup Condition="'$(TargetFramework)' == 'net8.0'">
+    <ExtensionsVersion>8.*</ExtensionsVersion>
+  </PropertyGroup>
+  
   <!-- .NET 9 版本 -->
   <PropertyGroup Condition="'$(TargetFramework)' == 'net9.0'">
     <ExtensionsVersion>9.*</ExtensionsVersion>
@@ -37,6 +47,6 @@
 
   <!-- .NET 10 版本 -->
   <PropertyGroup Condition="'$(TargetFramework)' == 'net10.0'">
-    <ExtensionsVersion>10.*</ExtensionsVersion>
+    <ExtensionsVersion>10.0.*</ExtensionsVersion>
   </PropertyGroup>
 </Project>

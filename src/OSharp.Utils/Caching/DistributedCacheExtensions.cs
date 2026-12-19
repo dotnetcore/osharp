@@ -34,7 +34,7 @@ namespace OSharp.Caching
         public static Func<object, string> ToJsonFunc = val => val.ToJsonString();
 
         public static Func<string, Type, object> FromJsonFunc = (json, type) => json.FromJsonString(type);
-
+        
         /// <summary>
         /// 将对象存入缓存中
         /// </summary>
